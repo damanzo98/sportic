@@ -49,8 +49,7 @@ export default function PlayerCardPremium(props: Props & { onClick?: () => void 
     return () => { mounted = false };
   }, [props.id]);
 
-  // applied override id
-  const [appliedId, setAppliedId] = useState<string | null>(null);
+  // applied override id (stored above)
 
   const saveOverride = async () => {
     setSaving(true);
