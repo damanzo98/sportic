@@ -1,0 +1,51 @@
+﻿
+> sportric@0.1.0 build
+> next build
+
+Γû▓ Next.js 16.2.6 (Turbopack)
+
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 3.5s
+  Running TypeScript ...
+  Finished TypeScript in 3.2s ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/27) ...
+  Generating static pages using 11 workers (6/27) 
+  Generating static pages using 11 workers (13/27) 
+  Generating static pages using 11 workers (20/27) 
+Γ£ô Generating static pages using 11 workers (27/27) in 367ms
+  Finalizing page optimization ...
+
+Route (app)
+Γöî Γùï /
+Γö£ Γùï /_not-found
+Γö£ Γùï /admin/users
+Γö£ ╞Æ /api/athletes
+Γö£ ╞Æ /api/auth
+Γö£ ╞Æ /api/auth/demo
+Γö£ ╞Æ /api/auth/register
+Γö£ ╞Æ /api/auth/reset
+Γö£ ╞Æ /api/overrides
+Γö£ ╞Æ /api/settings
+Γö£ ╞Æ /api/upload
+Γö£ ╞Æ /api/users
+Γö£ Γùï /dashboard
+Γö£ ╞Æ /dashboard/atleta/[id]
+Γö£ Γùï /dashboard/atleti/manage
+Γö£ Γùï /dashboard/dashboard
+Γö£ Γùï /dashboard/hub
+Γö£ Γùï /dashboard/medical
+Γö£ Γùï /dashboard/performance
+Γö£ Γùï /dashboard/prevenzione
+Γö£ Γùï /dashboard/rosa
+Γö£ ╞Æ /dashboard/rosa/[status]
+Γö£ Γùï /dashboard/sportric-demo
+Γö£ Γùï /login
+Γö£ Γùï /register
+Γö£ Γùï /reset
+Γöö Γùï /settings
+
+
+Γùï  (Static)   prerendered as static content
+╞Æ  (Dynamic)  server-rendered on demand
+

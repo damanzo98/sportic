@@ -16,10 +16,14 @@ export default function BentoDashboardLayout({ children }: { children?: React.Re
   const [activeFilter, setActiveFilter] = useState<'all'|'total'|'risk'|'monitor'|'optimal'>('all');
   const [selectedPlayer, setSelectedPlayer] = useState<any | null>(null);
 
-  const players = [
-    { id: "p1", name: "Luca Ferri", role: "Centrocampista", img: "/uploads/mock_player_1.jpg", status: "prime", morningDataPresent: true, daysOut: 0, pastInjuries: ["hamstring"] },
-    { id: "p2", name: "Marco Riva", role: "Attaccante", img: "/uploads/mock_player_2.jpg", status: "warning", morningDataPresent: false, daysOut: 4, pastInjuries: ["knee","ankle"] },
-    { id: "p3", name: "Andrea Neri", role: "Difensore", img: "/uploads/mock_player_3.jpg", status: "danger", morningDataPresent: false, daysOut: 12, pastInjuries: ["shoulder"] },
+  // Define local Status type to match PlayerCardPremium
+  type Status = 'prime' | 'warning' | 'danger' | 'rehab';
+  type Player = { id: string; name: string; role: string; img: string; status: Status; morningDataPresent: boolean; daysOut: number; pastInjuries: string[] };
+
+  const players: Player[] = [
+    { id: "p1", name: "Luca Ferri", role: "Centrocampista", img: "/uploads/mock_player_1.jpg", status: 'prime', morningDataPresent: true, daysOut: 0, pastInjuries: ["hamstring"] },
+    { id: "p2", name: "Marco Riva", role: "Attaccante", img: "/uploads/mock_player_2.jpg", status: 'warning', morningDataPresent: false, daysOut: 4, pastInjuries: ["knee","ankle"] },
+    { id: "p3", name: "Andrea Neri", role: "Difensore", img: "/uploads/mock_player_3.jpg", status: 'danger', morningDataPresent: false, daysOut: 12, pastInjuries: ["shoulder"] },
   ];
 
   return (
