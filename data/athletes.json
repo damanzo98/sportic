@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1779663721262,
+    "name": "E2E Tester",
+    "age": 24,
+    "photo": "/uploads/test-1x1.png",
+    "role": "tester",
+    "status": "optimal",
+    "acwr": 1,
+    "medical": {
+      "hrv": 60,
+      "readiness": 85
+    }
+  }
+]

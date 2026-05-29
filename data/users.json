@@ -1,0 +1,22 @@
+[
+  {
+    "username": "admin",
+    "passwordHash": "$2a$10$23VxEf/CUpTKI30g4j965eR9Ob8t/3QRI6fC.pvddwsA9uEueu0QC",
+    "role": "admin"
+  },
+  {
+    "username": "hyrozen",
+    "passwordHash": "$2a$10$9hz0Hx5W.Ubp3BziKuKoFuchXUfLc2z4uB/XOIGbyLW2YloXGyAua",
+    "role": "user"
+  },
+  {
+    "username": "damanzo98",
+    "passwordHash": "$2a$10$oFskH4SKa03dKw86fc5aIe7fQARkyo/66CdO.HQq/GobzjI9/KbFi",
+    "role": "user"
+  },
+  {
+    "username": "francesco",
+    "passwordHash": "$2a$10$CzyqKATVg52Zh2L4G4fRK.2Dkw1k9AjuxpPQD7bydt2IlvO0weJom",
+    "role": "user"
+  }
+]
